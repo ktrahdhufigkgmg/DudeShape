@@ -1,0 +1,154 @@
+
+/* button:hover {
+    background-color: black;
+    color: white;
+} */
+
+/* a:active {
+    color: chocolate;
+} */
+
+/* button:focus {
+    background-color: cadetblue;
+    color: white;
+    border: none;
+} */
+
+/* li:first-child {
+    color: red;
+}
+
+li:last-child {
+    color: blue;
+} */
+
+/* li:nth-child(3) {
+    color: cadetblue;
+}
+
+li:nth-child(5) {
+    color: cadetblue;
+}
+
+li:nth-child(1) {
+    color: cadetblue;
+}
+
+li:nth-child(6) {
+    color: cadetblue;
+} */
+
+/* li:nth-child(odd) {
+    color: blue;
+}
+
+li:nth-child(even) {
+    color: red;
+} */
+
+/* Псевдо элемент */
+
+/* p::after {
+    content: "👈";
+}
+
+p::before {
+    content: "Hello";
+}
+
+p::first-letter {
+    color: red;
+    font-size: 40px;
+} */
+
+/* p::first-line {
+    color: white;
+    background-color: black;
+} */
+
+/* p::selection {
+    background-color: black;
+    color: white;
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.container {
+  width: 1144px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    color: #244d4d;
+  }
+}
+nav {
+  display: flex;
+  gap: 60px;
+}
+
+.blog {
+  display: flex;
+
+  align-items: center;
+  background-color: #154444;
+  h1 {
+    font-size: 50px;
+    color: aliceblue;
+    margin: 50px 0x;
+  }
+  p {
+    color: aliceblue;
+    margin: 30px 0;
+  }
+  button {
+    color: rgb(71, 72, 73);
+    background-color: aliceblue;
+    width: 100px;
+    border-radius: 8px;
+    height: 40px;
+  }
+}
+.hero {
+  margin-left: 70px;
+}
+h1 {
+  margin: 30px 0;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 50px 0;
+}
+.hello2 {
+  display: flex;
+  align-items: start;
+  gap: 30px;
+  margin: 20px 0;
+  /* padding: 30px 50px; */
+}
+
+.lol{
+box-shadow: 0px 13px 26px 0px #00000012;
+width: 380px;
+height: 380px;
+}
+
+.lol-texts {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content{
+    display: flex;
+    gap: 50px;
+}
